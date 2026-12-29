@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Sela Coffee Space">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A3C2B"/>
+      <stop offset="100%" stop-color="#022617"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" fill="url(#g)"/>
+  <circle cx="600" cy="400" r="170" fill="none" stroke="#FEB149" stroke-width="6" opacity="0.85"/>
+  <path d="M520 350h140v110a70 70 0 0 1-70 70 70 70 0 0 1-70-70z" fill="none" stroke="#D3FAE1" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M660 375h35a40 40 0 0 1 0 80h-35" fill="none" stroke="#D3FAE1" stroke-width="10" stroke-linecap="round"/>
+  <path d="M565 310c0-20 18-24 18-44M605 310c0-20 18-24 18-44M645 310c0-20 18-24 18-44" fill="none" stroke="#FEB149" stroke-width="8" stroke-linecap="round"/>
+  <text x="600" y="680" text-anchor="middle" font-family="Georgia, 'Playfair Display', serif" font-size="72" fill="#D3FAE1">sela.</text>
+  <text x="600" y="732" text-anchor="middle" font-family="Verdana, sans-serif" font-size="22" letter-spacing="6" fill="#A9CFB7">COFFEE SPACE</text>
+</svg>

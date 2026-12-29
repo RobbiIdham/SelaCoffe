@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  .material-symbols-outlined,
+  .material-symbols-rounded,
+  .material-symbols-sharp,
+  .material-icons {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  .material-symbols-outlined.is-filled {
+    font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  [hidden] {
+    display: none !important;
+  }
+  [x-cloak] {
+    display: none !important;
+  }
+}
+
+@layer components {
+  .sela-input {
+    @apply w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary;
+  }
+
+  .sela-input-sm {
+    @apply w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 text-label-lg text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary;
+  }
+
+  .sela-textarea {
+    @apply w-full rounded-DEFAULT border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary;
+  }
+
+  .sela-label {
+    @apply block font-label text-label-lg text-light-on-surface;
+  }
+
+  .sela-btn-primary {
+    @apply inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary px-gutter-lg py-gutter-sm font-label text-label-lg text-light-on-primary transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .sela-btn-secondary {
+    @apply inline-flex items-center justify-center gap-gutter-sm rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-lg py-gutter-sm font-label text-label-lg text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .sela-btn-amber {
+    @apply inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-secondary-container px-gutter-lg py-gutter-sm font-label text-label-lg text-light-on-secondary-container transition-opacity duration-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .sela-btn-danger {
+    @apply inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-error px-gutter-lg py-gutter-sm font-label text-label-lg text-light-on-error transition-opacity duration-state-change hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-error disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .sela-btn-ghost {
+    @apply inline-flex items-center justify-center gap-gutter-xs rounded-full px-gutter-md py-gutter-xs font-label text-label-sm text-light-on-surface transition-colors duration-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary;
+  }
+
+  .sela-card {
+    @apply rounded-xl border border-light-outline-variant bg-light-surface-container-lowest;
+  }
+
+  .sela-chip {
+    @apply inline-flex items-center gap-gutter-xs rounded-full px-gutter-sm py-gutter-xs font-label text-label-sm;
+  }
+}
